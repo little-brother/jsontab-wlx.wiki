@@ -15,6 +15,7 @@
 Check `json-wlx`-section in `c:\Users\%User%\AppData\Roaming\GHISLER\lsplugin.ini`
 | Key | Default|
 |-----|--------|
+|font|Arial|
 |font-size|16|
 |splitter-width|200|
 |max-file-size|1000000 (1mb)|

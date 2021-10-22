@@ -12,7 +12,7 @@
 |Ctrl + Tab | Switch focus to the previous control |
 
 # Settings
-Check `json-wlx`-section in `c:\Users\%User%\AppData\Roaming\GHISLER\lsplugin.ini`
+Check `jsontab`-section in `c:\Users\%User%\AppData\Roaming\GHISLER\lsplugin.ini`
 | Key | Default|
 |-----|--------|
 |font|Arial|

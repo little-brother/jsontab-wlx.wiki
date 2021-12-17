@@ -23,13 +23,14 @@ If the plugin folder contains `jsontab.ini` then settings will be read from it.
 |-----|--------|
 |font|Arial|
 |font-size|16|
-|splitter-width|200|
+|splitter-position|200|
 |max-file-size|1000000 (1mb)|
 |max-column-width|300|
 |tab-no|0|
 |filter-row|1|
 |filter-align|0 (-1 - left, 0 - center, 1 - right)|
 |dark-theme|0|
+|copy-column|0|
 |text-color|RGB(0, 0, 0)|
 |back-color|RGB(255, 255, 255)|
 |back-color2|RGB(240, 240, 240)|

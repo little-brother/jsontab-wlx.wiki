@@ -16,6 +16,9 @@
 |Shift + C | Copy selected row(s)|
 |Ctrl + Shift + C | Copy column|
 
+Hold `Ctrl + Shift` while a node changing to prevent filters reset.<br>
+Select `Copy as json` with `Ctrl` to get a minified json. 
+
 # Settings
 Check `jsontab`-section in `c:\Users\%User%\AppData\Roaming\GHISLER\lsplugin.ini`.<br>
 If the plugin folder contains `jsontab.ini` then settings will be read from it.

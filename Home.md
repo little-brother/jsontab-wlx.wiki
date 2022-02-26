@@ -15,6 +15,9 @@
 |Ctrl + C | Copy current value |
 |Shift + C | Copy selected row(s)|
 |Ctrl + Shift + C | Copy column|
+|Ctrl + Column click| Hide column|
+|Ctrl + Space|Restore all hidden columns|
+|Alt + Cell click|Extract an url from the cell and open it in a browser|
 
 Hold `Ctrl + Shift` while a node changing to prevent filters reset.<br>
 Select `Copy as json` with `Ctrl` to get a minified json. 
@@ -32,6 +35,7 @@ If the plugin folder contains `jsontab.ini` then settings will be read from it.
 |tab-no|0|
 |filter-row|1|
 |filter-align|0 (-1 - left, 0 - center, 1 - right)|
+|filter-case-sensitive|0|
 |dark-theme|0|
 |copy-column|0|
 |text-color|RGB(0, 0, 0)|
@@ -53,14 +57,14 @@ If the plugin folder contains `jsontab.ini` then settings will be read from it.
 
 # How to build
 ```
-set "dir=%cd%"
-echo %dir%
+del jsontab.wlx
+del jsontab.wlx64
 
 rem 32bit, mingw64
-pushd c:\mingw64\mingw32\bin
-c:\mingw64\mingw32\bin\i686-w64-mingw32-gcc.exe -Wl,--kill-at -shared -static %dir%/main.c %dir%/parson.c -o %dir%/json-wlx.wlx -m32 -s -Os -lgdi32 -lcomctl32
+set PATH=c:\mingw64\mingw32\bin;%PATH%
+gcc.exe -Wl,--kill-at -shared -static main.c parson.c -o jsontab.wlx -m32 -s -Os -lgdi32 -lcomctl32 -luxtheme
 
 rem 64bit, mingw64
-pushd c:\mingw64\mingw64\bin
-c:\mingw64\mingw64\bin\x86_64-w64-mingw32-gcc.exe -Wl,--kill-at -shared -static %dir%/main.c %dir%/parson.c -o %dir%/json-wlx.wlx64 -m64 -s -Os -lgdi32 -lcomctl32
+set PATH=c:\mingw64\mingw64\bin;%PATH%
+gcc.exe -Wl,--kill-at -shared -static main.c parson.c -o jsontab.wlx64 -m64 -s -Os -lgdi32 -lcomctl32 -luxtheme
 ```

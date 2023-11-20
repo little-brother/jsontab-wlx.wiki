@@ -18,6 +18,8 @@
 |Ctrl + Column click| Hide column|
 |Ctrl + Space|Restore all hidden columns|
 |Alt + Cell click|Extract an url from the cell and open it in a browser|
+|Ctrl + 1, Ctrl + 2, ... | Sort by column number |
+|Ctrl + 0 | Sort by current column |
 
 Hold `Ctrl + Shift` while a node changing to prevent filters reset.<br>
 Select `Copy as json` with `Ctrl` to get a minified json. 
